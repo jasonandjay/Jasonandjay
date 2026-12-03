@@ -1,27 +1,21 @@
-### Hi there 👋
+### Hi there 👋 I'm Jason
 
-<!--
-**jasonandjay/Jasonandjay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A programmer who's both noobish and playful, based in Hong Kong. 🇭🇰
 
-Here are some ideas to get you started:
+- 🔭 I’m currently exploring Web3, TypeScript and JavaScript
+- 📚 I collect quality content and classical problems — see my notes below
+- 💬 Ask me about JavaScript, VuePress, and learning in public
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+### 📌 Pinned projects
 
-<a href="#">
-  <img height=300 align="center" src="https://github-profile-trophy.vercel.app/?username=jasonandjay&column=6&theme=onedark&no-frame=true&no-bg=true&hide=reviews" />
-</a>
--->
+- **[study](https://github.com/jasonandjay/study)** ⭐ 35 · 🍴 115 — learning notes & classical problems, built with VuePress
+- **[project](https://github.com/jasonandjay/project)** ⭐ 13 · 🍴 22 — projects and resources from my learning journey
+
+### 📊 Stats
 
 <a href="#">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=jasonandjay" />
+  <img height="200" align="center" src="https://github-readme-stats.vercel.app/api?username=jasonandjay&show_icons=true&theme=onedark&hide_border=true" />
 </a>
 <a href="#">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=jasonandjay&layout=compact&langs_count=8&card_width=320" />
+  <img height="200" align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=jasonandjay&layout=compact&langs_count=8&card_width=320&theme=onedark&hide_border=true" />
 </a>
